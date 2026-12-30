@@ -13,6 +13,7 @@ repositories, releases, automation and collaboration.
 - **[home-operations](https://github.com/maverickd650-labs/home-operations)** — a
   Flux Operator GitOps repository for a home based kubernetes cluster.
 - **[infra](https://github.com/maverickd650-labs/infra)** - infrastructure for docker GitOps for non cluster infrastructure.
+- **[kubepage](https://github.com/maverickd650-labs/kubepage)** - homepage feel but adapted for kubernetes cluster and my own needs.
 - **[rss2discord](https://github.com/maverickd650-labs/rss2discord)** — a
   Kubernetes operator that delivers RSS and Atom feed updates to Discord.
 
